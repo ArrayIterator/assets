@@ -132,7 +132,14 @@ just a gray background + the KK logo in the centre.
 - Use as the fallback when a post has no featured image
   (`FeaturedImage::defaultThumbnailUrl()` in the KK theme).
 
-## Not in the final set
+## 4. Gradient Green -> Gold (added 2026-11-28)
 
-`kk-icon-gradient-green-gold.*` (green -> gold) is an alternate,
-not part of the final 3 versions above.
+- `kk-icon-gradient-green-gold.svg` — 512 x 512, transparent bg
+- `kk-icon-gradient-green-gold-512.png` — 512 x 512, transparent bg
+
+Diagonal gradient, Relay-style multi-stop:
+
+`#0B6B3A` -> `#2FA36B` -> `#8FAE4B` -> `#E3B850` -> `#F6D365`
+
+Same gradient rules as the other gradient versions
+(`fill="url(#grad)"`, cannot be recoloured with CSS `color`).

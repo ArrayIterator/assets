@@ -15,6 +15,7 @@ users/<user>/
 ## Koperasi Kita icon
 
 `users/koperasikita/images/icons/` holds the K icon set (flat,
-gradient gold, gradient grayscale), each in SVG + PNG 512.
+gradient gold, gradient grayscale, gradient green-gold), each in
+SVG + PNG 512.
 See `users/koperasikita/documents/kk-icon-wp-note.md` for the
 WordPress usage notes.
