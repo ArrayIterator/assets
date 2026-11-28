@@ -119,18 +119,22 @@ before using it on white.
 
 ## Placeholder (featured image fallback)
 
-- `kk-placeholder.svg` — 1200 x 675 (16:9)
-- `kk-placeholder-1200x675.png` — 1200 x 675
+3 versions, all 1200 x 675 (16:9), gray background `#E8EDF3`,
+K icon 270px tall, centred. Same pattern as the padangkita
+placeholder, but with the new K icon in the middle instead of the
+generic image icon. Per the 2026-11-26 rule: no rounded corners,
+no border, just a gray background + the KK logo in the centre.
+Use as the fallback when a post has no featured image
+(`FeaturedImage::defaultThumbnailUrl()` in the KK theme).
 
-Same pattern as the padangkita placeholder (640x360, `#e8edf3`),
-but with the new K icon in the middle instead of the generic
-image icon. Per the 2026-11-26 rule: no rounded corners, no border,
-just a gray background + the KK logo in the centre.
-
-- Background: `#E8EDF3`
-- Icon: Flat K in Koperasi green `#0B6B3A`, 270px tall, centred
-- Use as the fallback when a post has no featured image
-  (`FeaturedImage::defaultThumbnailUrl()` in the KK theme).
+- Green — `kk-placeholder.svg` / `kk-placeholder-1200x675.png`:
+  Flat K in Koperasi green `#0B6B3A`
+- Gold-Green — `kk-placeholder-gradient-green-gold.svg` /
+  `kk-placeholder-gradient-green-gold-1200x675.png`:
+  `#0B6B3A` -> `#2FA36B` -> `#8FAE4B` -> `#E3B850` -> `#F6D365`
+- Gold — `kk-placeholder-gradient-gold.svg` /
+  `kk-placeholder-gradient-gold-1200x675.png`:
+  `#F6D365` -> `#E3B850` -> `#C9962E`
 
 ## 4. Gradient Green -> Gold (added 2026-11-28)
 
