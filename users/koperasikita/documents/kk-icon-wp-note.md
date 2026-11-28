@@ -136,3 +136,8 @@ before using it on white.
 - Mobile needs no separate upload: mobile logo falls back to the desktop logo automatically.
 - Do NOT use a single prefers-color-scheme SVG for the header: it only follows the OS setting and ignores the theme's manual dark-mode toggle. The two-file route is the correct one here.
 - `kk-banner-white.svg` (all-white mono) is for colored/dark-green surfaces, not for the theme's light/dark slots.
+
+## Alternate logo (leaf K, from the theme)
+- Source: the theme's `assets/img/logo-k.svg` (header/drawer/setup fallback mark) — the original leaf-K artwork: green leaf stem + two gold leaves. This is the wavy traced original, NOT the cleaned tangent-smooth kk icon set.
+- `images/alternate/alternate-icon.svg` + `alternate-icon-512.png` — tight-cropped to the artwork (viewBox 282 204 1037 1211); PNG is 512x598 (the artwork is portrait, not square).
+- `images/alternate/alternate-placeholder.svg` + `alternate-placeholder-1200x675.png` — gray #E8EDF3 background, leaf logo 270px tall centred, 16:9, same pattern as the kk placeholders.
