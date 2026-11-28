@@ -117,33 +117,22 @@ On a light background the Flat SVG / transparent PNG is invisible
 unless `color` is set first (e.g. `#0B6B3A`). Always set the colour
 before using it on white.
 
-## Placeholder (featured image fallback)
+## Banner logo (horizontal lockup)
+- Files: `kk-banner.svg` + `kk-banner-512.png`, 512x125, transparent, full mepet (content touches all canvas edges).
+- Icon: green-gold gradient K. Title "Koperasi Kita": Georgia Bold 20px #1B1B1B. Tagline "Suara Ekonomi Kerakyatan": system sans 13px #5B6470. Text is converted to paths in the SVG, so it renders identically anywhere.
+- Note: title/tagline are dark, so the banner needs a light background to stay readable.
+- NOT used in the site header — the header uses the original HTML (56x56 icon + text spans). The banner is a standalone asset.
 
-3 versions, all 1200 x 675 (16:9), gray background `#E8EDF3`,
-K icon 270px tall, centred. Same pattern as the padangkita
-placeholder, but with the new K icon in the middle instead of the
-generic image icon. Per the 2026-11-26 rule: no rounded corners,
-no border, just a gray background + the KK logo in the centre.
-Use as the fallback when a post has no featured image
-(`FeaturedImage::defaultThumbnailUrl()` in the KK theme).
+## Banner variants (2026-11-28, naming fixed 17:04)
+- `kk-banner-dark.svg` + `kk-banner-dark-512.png` — DARK artwork: gradient green-gold K, title black #1B1B1B, tagline gray #5B6470. For light backgrounds. 512x125, transparent, full mepet. (Same artwork as the standard `kk-banner.svg`.)
+- `kk-banner-light.svg` + `kk-banner-light-512.png` — LIGHT artwork: gradient green-gold K, title white #FFFFFF, tagline light gray #C9CFD6. For dark backgrounds. 512x125, transparent, full mepet.
+- `kk-banner-white.svg` + `kk-banner-white-512.png` — all-white mono version (white K + white title/tagline), for colored/dark-green surfaces. 512x125, transparent, full mepet.
+- Naming rule (user): dark = black text, light = white text.
 
-- Green — `kk-placeholder.svg` / `kk-placeholder-1200x675.png`:
-  Flat K in Koperasi green `#0B6B3A`
-- Gold-Green — `kk-placeholder-gradient-green-gold.svg` /
-  `kk-placeholder-gradient-green-gold-1200x675.png`:
-  `#0B6B3A` -> `#2FA36B` -> `#8FAE4B` -> `#E3B850` -> `#F6D365`
-- Gold — `kk-placeholder-gradient-gold.svg` /
-  `kk-placeholder-gradient-gold-1200x675.png`:
-  `#F6D365` -> `#E3B850` -> `#C9962E`
-
-## 4. Gradient Green -> Gold (added 2026-11-28)
-
-- `kk-icon-gradient-green-gold.svg` — 512 x 512, transparent bg
-- `kk-icon-gradient-green-gold-512.png` — 512 x 512, transparent bg
-
-Diagonal gradient, Relay-style multi-stop:
-
-`#0B6B3A` -> `#2FA36B` -> `#8FAE4B` -> `#E3B850` -> `#F6D365`
-
-Same gradient rules as the other gradient versions
-(`fill="url(#grad)"`, cannot be recoloured with CSS `color`).
+## Banner dark & light in the theme (native, no code needed)
+- The theme already has light + dark logo slots (Logo.php): it renders both and swaps them with `html[data-color-scheme="dark"]` — so the header toggle is followed, not just the OS setting.
+- WARNING — the theme's slot names use the opposite convention from the file names: the theme's "Dark Logo" slot is the logo shown IN dark mode, so it needs WHITE text = upload `kk-banner-light.svg` there. The Custom Logo (light mode) slot needs BLACK text = upload `kk-banner-dark.svg` (or the standard `kk-banner.svg`).
+- Turn OFF "Show Title Text" (and slogan) — the banner already contains the title + tagline as paths, otherwise the text renders twice.
+- Mobile needs no separate upload: mobile logo falls back to the desktop logo automatically.
+- Do NOT use a single prefers-color-scheme SVG for the header: it only follows the OS setting and ignores the theme's manual dark-mode toggle. The two-file route is the correct one here.
+- `kk-banner-white.svg` (all-white mono) is for colored/dark-green surfaces, not for the theme's light/dark slots.
