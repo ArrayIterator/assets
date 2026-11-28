@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Placeholder image">
-<rect x="0" y="0" width="1200" height="675" fill="#E8EDF3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Placeholder image" color="#E8EDF3">
+<rect x="0" y="0" width="1200" height="675" fill="currentColor"/>
 <svg x="484.4" y="202.5" width="231.2" height="270" viewBox="282 204 1037 1211">
 <ns0:defs xmlns:ns0="http://www.w3.org/2000/svg"><ns0:linearGradient id="gradGreen" gradientUnits="userSpaceOnUse" x1="282" y1="204" x2="1319" y2="1415"><ns0:stop offset="0" stop-color="#5FBF8F" /><ns0:stop offset="0.45" stop-color="#1F8A54" /><ns0:stop offset="1" stop-color="#0B6B3A" /></ns0:linearGradient><ns0:linearGradient id="gradGold" gradientUnits="userSpaceOnUse" x1="282" y1="204" x2="1319" y2="1415"><ns0:stop offset="0" stop-color="#EBCB5D" /><ns0:stop offset="0.45" stop-color="#C9962E" /><ns0:stop offset="1" stop-color="#8C6D1F" /></ns0:linearGradient></ns0:defs>
 

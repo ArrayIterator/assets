@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Koperasi Kita">
-<rect width="1200" height="675" fill="#e8edf3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Koperasi Kita" color="#E8EDF3">
+<rect width="1200" height="675" fill="currentColor"/>
 <g transform="translate(465.0,202.5) scale(0.29573)">
 <path d="M 810 48 L 709 50 L 220 542 C 154 608 213 738 257 795 L 342 795 C 302 749 217 656 277 595 L 810 48 Z" fill="#0B6B3A"/>
 <path d="M 657 48 L 572 54 L 179 424 C 138 463 134 543 164 589 C 164 562 168 530 189 509 L 657 48 Z" fill="#0B6B3A"/>
