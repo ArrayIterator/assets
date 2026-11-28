@@ -1,0 +1,34 @@
+# Assets repo - images and documents ARE tracked.
+# This file only ignores OS, editor and temporary junk.
+# Do not add image or document extensions here.
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Temporary / backup / cache
+*.tmp
+*.temp
+*.bak
+*.orig
+*.cache
+__MACOSX/
+.Spotlight-V100/
+.Trashes/
+
+# Build artifacts - bundles are rebuilt from the tracked files
+*.zip
