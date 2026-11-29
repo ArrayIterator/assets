@@ -2,7 +2,7 @@
 
 Clean paths (2026-11-28): all SVGs were redrawn by hand from the
 traced shape — only straight lines (L) and single smooth curves (C),
-5 paths, no wavy tracer edges. `kk-icon.svg` is now 614 bytes.
+5 paths, no wavy tracer edges. `kk-icon-white.svg` is now 589 bytes.
 Shape fidelity vs the original: 96.3% mask overlap (IoU).
 Tangent-smooth joints (2026-11-28): every line-to-curve joint is
 tangent-continuous (0 degrees kink, verified by measurement) — the
@@ -22,9 +22,9 @@ No text, no "koperasikita.com", no tagline.
 
 Final set — 3 versions, each in SVG + PNG 512:
 
-## 1. Flat
+## 1. Flat (White)
 
-- `kk-icon.svg` — 512 x 512 (viewBox 0 0 913 913), transparent bg
+- `kk-icon-white.svg` — viewBox 0 0 913 913, transparent bg
 - `kk-icon-512-transparent.png` — 512 x 512, white K, transparent bg
 - `kk-icon-512.png` — 512 x 512, dark-green background
 
@@ -68,14 +68,14 @@ to change.
 
 ### Header logo — inline the SVG (so currentColor works for Flat)
 
-Do NOT use `<img src="kk-icon.svg">` for the Flat header logo:
+Do NOT use `<img src="kk-icon-white.svg">` for the Flat header logo:
 an `<img>` SVG cannot be recoloured with `currentColor`.
 Inline it instead.
 
 ```php
 <?php
 // Theme header logo: inline SVG so CSS color controls the icon.
-echo file_get_contents( get_theme_file_path( 'assets/img/kk-icon.svg' ) );
+echo file_get_contents( get_theme_file_path( 'assets/img/kk-icon-white.svg' ) );
 ?>
 ```
 
