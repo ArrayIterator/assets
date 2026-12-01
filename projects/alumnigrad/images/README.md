@@ -91,9 +91,34 @@ The outer silhouette of the icon (the cap, the brows, and the shape of the face)
 
 ## Color
 
-| Mode | Color |
-|---|---|
-| Light | `#111827` (blue-black) |
-| Dark | `#FFFFFF` (white) |
+The icon uses a **smooth, flat gradient**: three color stops running diagonally from the top-left to the bottom-right, with no shadows, glows, or 3D effects. One gradient works on both light and dark backgrounds, so the logo no longer needs to switch colors per theme.
 
-The logo automatically switches color to match the reader's light or dark theme on GitHub.
+### Palettes
+
+| Name | Stops | File |
+|---|---|---|
+| Aurora | `#22D3EE` → `#6366F1` → `#A855F7` | [`alumnigrad-icon-aurora.svg`](color/alumnigrad-icon-aurora.svg) |
+| Sunset | `#FB923C` → `#F43F5E` → `#C026D3` | [`alumnigrad-icon-sunset.svg`](color/alumnigrad-icon-sunset.svg) |
+| Lagoon | `#34D399` → `#06B6D4` → `#3B82F6` | [`alumnigrad-icon-lagoon.svg`](color/alumnigrad-icon-lagoon.svg) |
+| Ember | `#F59E0B` → `#EF4444` → `#DB2777` | [`alumnigrad-icon-ember.svg`](color/alumnigrad-icon-ember.svg) |
+
+<p>
+  <img src="color/alumnigrad-icon-aurora.svg" alt="Aurora" width="96">
+  <img src="color/alumnigrad-icon-sunset.svg" alt="Sunset" width="96">
+  <img src="color/alumnigrad-icon-lagoon.svg" alt="Lagoon" width="96">
+  <img src="color/alumnigrad-icon-ember.svg" alt="Ember" width="96">
+</p>
+
+### Why It Works in Light and Dark Mode
+
+- **No extreme ends.** Very light colors disappear on white, and very dark colors disappear on near-black. Every stop is kept at a mid-level brightness with high saturation, so contrast holds on both sides.
+- **Neighboring hues.** Stops sit close together on the color wheel, so the transition stays clean and never turns muddy.
+- **The eyes and beak are cut-outs.** They are true holes in the shape (`evenodd`), so the page background shows through and stays readable in any theme.
+
+### Naming Convention
+
+```
+alumnigrad-icon-[gradient-name-lowercase].svg
+```
+
+Examples: `alumnigrad-icon-aurora.svg`, `alumnigrad-icon-sunset.svg`.
