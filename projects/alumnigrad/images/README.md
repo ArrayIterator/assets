@@ -1,8 +1,8 @@
 # PHILOSOPHY
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="alumnigrad-full-ligh.svg">
-  <img alt="AlumniGrad" src="alumnigrad-full-light-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="alumnigrad-full-light.svg">
+  <img alt="AlumniGrad" src="alumnigrad-full-dark.svg">
 </picture>
 
 ## The Meaning Behind the Logo
