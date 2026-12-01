@@ -1,6 +1,9 @@
 # PHILOSOPHY
 
-![AlumniGrad](alumnigrad-full.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="alumnigrad-full-ligh.svg">
+  <img alt="AlumniGrad" src="alumnigrad-full-light-dark.svg">
+</picture>
 
 ## The Meaning Behind the Logo
 
@@ -93,4 +96,4 @@ The outer silhouette of the icon (the cap, the brows, and the shape of the face)
 | Light | `#111827` (blue-black) |
 | Dark | `#FFFFFF` (white) |
 
-The logo automatically switches color to match the reader's light or dark mode.
+The logo automatically switches color to match the reader's light or dark theme on GitHub.
