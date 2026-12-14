@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 460" width="460" height="460" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="gTop" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0" stop-color="#3a6a7b"/>
+      <stop offset="0.7" stop-color="#386374"/>
+      <stop offset="1" stop-color="#2c5262"/>
+    </linearGradient>
+    <linearGradient id="gTR" x1="0.3" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#3d7585"/>
+      <stop offset="0.75" stop-color="#3b7384"/>
+      <stop offset="1" stop-color="#2a5565"/>
+    </linearGradient>
+    <linearGradient id="gRight" x1="0.1" y1="0.1" x2="0.9" y2="0.9">
+      <stop offset="0" stop-color="#43808e"/>
+      <stop offset="0.65" stop-color="#417d8b"/>
+      <stop offset="1" stop-color="#2b5766"/>
+    </linearGradient>
+    <linearGradient id="gBottom" x1="0.9" y1="0.35" x2="0.05" y2="0.95">
+      <stop offset="0" stop-color="#48898f"/>
+      <stop offset="0.7" stop-color="#46888f"/>
+      <stop offset="1" stop-color="#3c7479"/>
+    </linearGradient>
+    <linearGradient id="gShadeR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.6" stop-color="#1f4553" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1f4553" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <polygon points="23,183 230,33 278,183" fill="url(#gTop)"/>
+  <polygon points="230,33 437,183 309,275 278,183" fill="url(#gTR)"/>
+  <polygon points="437,183 358,427 230,333 309,275" fill="url(#gRight)"/>
+  <polygon points="437,183 358,427 230,333 309,275" fill="url(#gShadeR)"/>
+  <polygon points="23,183 358,427 102,427" fill="url(#gBottom)"/>
+</svg>
