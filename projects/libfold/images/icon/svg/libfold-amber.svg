@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2.173 2.173 508 508">
   <defs>
-    <linearGradient id="a" x1="320" y1="256" x2="320" y2="720" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -256.087891, -256.518242)">
+    <linearGradient id="a" x1="320" y1="256" x2="320" y2="720" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -253.780228, -253.832153)">
       <stop offset="0" stop-color="#17a5b5"/>
       <stop offset="0.42" stop-color="#1483b3"/>
       <stop offset="0.78" stop-color="#03588c"/>
       <stop offset="1" stop-color="#062840"/>
     </linearGradient>
-    <linearGradient id="b" x1="256" y1="720" x2="720" y2="720" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -256.087891, -256.518242)">
+    <linearGradient id="b" x1="256" y1="720" x2="720" y2="720" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -253.780228, -253.832153)">
       <stop offset="0" stop-color="#1794cf"/>
       <stop offset="0.32" stop-color="#0882a6"/>
       <stop offset="0.68" stop-color="#377480"/>
       <stop offset="1" stop-color="#1a3e48"/>
     </linearGradient>
-    <linearGradient id="c" x1="720" y1="320" x2="720" y2="768" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -256.087891, -256.518242)">
+    <linearGradient id="c" x1="720" y1="320" x2="720" y2="768" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -253.780228, -253.832153)">
       <stop offset="0" stop-color="#1e444f"/>
       <stop offset="0.38" stop-color="#336a75"/>
       <stop offset="0.76" stop-color="#458590"/>
       <stop offset="1" stop-color="#589ba5"/>
     </linearGradient>
-    <linearGradient id="d" x1="768" y1="256" x2="384" y2="329" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -256.087891, -256.518242)">
+    <linearGradient id="d" x1="768" y1="256" x2="384" y2="329" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -253.780228, -253.832153)">
       <stop offset="0" stop-color="#5e9fa9"/>
       <stop offset="0.48" stop-color="#4b7b74"/>
       <stop offset="0.82" stop-color="#855824"/>
       <stop offset="1" stop-color="#451a03"/>
     </linearGradient>
-    <linearGradient id="e" x1="480" y1="256" x2="440" y2="640" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -256.087891, -256.518242)">
+    <linearGradient id="e" x1="480" y1="256" x2="440" y2="640" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1, 0, 0, 1, -253.780228, -253.832153)">
       <stop offset="0" stop-color="#fbbf24"/>
       <stop offset="0.48" stop-color="#d97706"/>
       <stop offset="0.84" stop-color="#92400e"/>
       <stop offset="1" stop-color="#451a03"/>
     </linearGradient>
   </defs>
-  <path fill="url(#a)" d="M 127.912 -0.518 C 97.912 1.482 83.912 25.482 83.912 61.482 L 83.912 423.482 C 29.908 423.482 -0.092 401.482 -0.092 375.482 L -0.092 125.482 C -0.092 97.482 11.908 79.482 39.908 51.482 L 65.912 25.482 C 82.418 9.562 105.912 -0.518 127.912 -0.518" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, 2.2737367544323206e-13, 0)"/>
-  <path fill="url(#b)" d="M -0.092 375.482 C -0.092 401.482 29.908 423.482 83.912 423.482 L 423.912 423.482 L 423.912 457.482 C 423.912 487.482 405.912 507.482 375.912 507.482 L 139.912 507.482 C 107.912 507.482 89.912 497.482 61.912 469.482 L 19.908 427.482 C 3.908 411.482 -0.092 395.482 -0.092 375.482" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, 2.2737367544323206e-13, 0)"/>
-  <path fill="url(#c)" d="M 423.912 83.482 C 477.912 83.482 507.912 95.482 507.912 127.482 L 507.912 383.482 C 507.912 411.482 495.912 429.482 467.912 457.482 L 431.912 491.482 C 413.912 505.482 397.912 507.482 375.912 507.482 C 405.912 507.482 423.912 487.482 423.912 457.482 L 423.912 83.482 Z" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, 2.2737367544323206e-13, 0)"/>
-  <path fill="url(#d)" d="M 261.912 -0.518 L 391.912 -0.518 C 421.912 -0.518 439.912 9.482 467.912 37.482 L 487.912 57.482 C 501.912 71.482 507.912 91.482 507.912 127.482 C 507.912 95.482 477.912 83.482 423.912 83.482 L 211.912 83.482 L 211.912 49.482 C 211.912 19.482 231.912 -0.518 261.912 -0.518" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, 2.2737367544323206e-13, 0)"/>
-  <path fill="url(#e)" d="M 261.912 -0.518 C 231.912 -0.518 211.912 19.482 211.912 49.482 L 211.912 295.482 L 127.912 379.482 L 127.912 127.482 C 127.912 99.482 139.912 81.482 167.912 53.482 L 195.912 25.482 C 217.912 3.482 237.912 -0.518 261.912 -0.518" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, 2.2737367544323206e-13, 0)"/>
+  <path fill="url(#a)" d="M 130.22 2.173 C 100.22 4.173 86.22 28.173 86.22 64.168 L 86.22 426.168 C 32.216 426.168 2.216 404.168 2.216 378.168 L 2.216 128.168 C 2.216 100.168 14.216 82.168 42.216 54.168 L 68.22 28.173 C 84.726 12.243 108.22 2.173 130.22 2.173" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, -1.1368683772161603e-13, 0)"/>
+  <path fill="url(#b)" d="M 2.216 378.168 C 2.216 404.168 32.216 426.168 86.22 426.168 L 426.22 426.168 L 426.22 460.168 C 426.22 490.168 408.22 510.168 378.22 510.168 L 142.22 510.168 C 110.22 510.168 92.22 500.168 64.22 472.168 L 22.216 430.168 C 6.216 414.168 2.216 398.168 2.216 378.168" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, -1.1368683772161603e-13, 0)"/>
+  <path fill="url(#c)" d="M 426.22 86.168 C 480.22 86.168 510.22 98.168 510.22 130.168 L 510.22 386.168 C 510.22 414.168 498.22 432.168 470.22 460.168 L 434.22 494.168 C 416.22 508.168 400.22 510.168 378.22 510.168 C 408.22 510.168 426.22 490.168 426.22 460.168 L 426.22 86.168 Z" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, -1.1368683772161603e-13, 0)"/>
+  <path fill="url(#d)" d="M 264.22 2.173 L 394.22 2.173 C 424.22 2.173 442.22 12.173 470.22 40.173 L 490.22 60.168 C 504.22 74.168 510.22 94.168 510.22 130.168 C 510.22 98.168 480.22 86.168 426.22 86.168 L 214.22 86.168 L 214.22 52.173 C 214.22 22.173 234.22 2.173 264.22 2.173" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, -1.1368683772161603e-13, 0)"/>
+  <path fill="url(#e)" d="M 264.22 2.173 C 234.22 2.173 214.22 22.173 214.22 52.173 L 214.22 298.168 L 130.22 382.168 L 130.22 130.168 C 130.22 102.168 142.22 84.168 170.22 56.168 L 198.22 28.173 C 220.22 6.173 240.22 2.173 264.22 2.173" style="stroke-width: 1;" transform="matrix(1, 0, 0, 1, -1.1368683772161603e-13, 0)"/>
 </svg>
